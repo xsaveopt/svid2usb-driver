@@ -295,7 +295,7 @@ dependencies = [
 
 [[package]]
 name = "em28281"
-version = "0.1.0"
+version = "0.0.0"
 dependencies = [
  "libusb1-sys",
  "rusb",
@@ -856,7 +856,7 @@ checksum = "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f"
 
 [[package]]
 name = "svid2usb"
-version = "0.1.0"
+version = "0.0.0"
 dependencies = [
  "cpal",
  "em28281",
@@ -1176,7 +1176,7 @@ dependencies = [
 
 [[package]]
 name = "xtask"
-version = "0.1.0"
+version = "0.0.0"
 dependencies = [
  "anyhow",
  "bindgen",
